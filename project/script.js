@@ -48,8 +48,8 @@ function showDetails(event){
     event.preventDefault()
     confirmationWindow.style.display="block"
     form.style.opacity="0.5"
-    userEmail.textContent=email.value;
-    userPassword.textContent=password.value;
+    userEmail.textContent=`Email : ${email.value}`;
+    userPassword.textContent=`Password : ${password.value}`;
 
 }
 function alertMessage(){
